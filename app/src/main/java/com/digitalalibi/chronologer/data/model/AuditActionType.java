@@ -1,0 +1,17 @@
+package com.digitalalibi.chronologer.data.model;
+
+public enum AuditActionType {
+    INVESTIGATION_CREATED,
+    INVESTIGATION_UPDATED,
+    INVESTIGATION_DELETED,
+    SCAN_STARTED,
+    SCAN_COMPLETED,
+    IMAGE_INDEXED,
+    HASH_VERIFIED,
+    HASH_MISMATCH,
+    FILTERS_APPLIED,
+    REPORT_EXPORTED_PDF,
+    REPORT_EXPORTED_JSON,
+    DEMO_DATA_LOADED,
+    DATA_PURGED
+}

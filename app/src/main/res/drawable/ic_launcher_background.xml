@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep midnight tactical background -->
+    <path
+        android:fillColor="#0A0E17"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Dark gradient base plate -->
+    <path
+        android:fillColor="#101826"
+        android:pathData="M12,12h84v84h-84z" />
+
+    <!-- Subtle radar concentric circles -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-42,0a42,42 0 1,1 84,0a42,42 0 1,1 -84,0" />
+    <path
+        android:strokeColor="#253549"
+        android:strokeWidth="0.8"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-30,0a30,30 0 1,1 60,0a30,30 0 1,1 -60,0" />
+    <path
+        android:strokeColor="#334155"
+        android:strokeWidth="0.6"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-18,0a18,18 0 1,1 36,0a18,18 0 1,1 -36,0" />
+
+    <!-- Crosshair grid lines -->
+    <path
+        android:strokeColor="#1E293B"
+        android:strokeWidth="0.8"
+        android:pathData="M54,12L54,96 M12,54L96,54" />
+
+    <!-- Corner forensic tech brackets -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeAlpha="0.4"
+        android:strokeWidth="1.5"
+        android:pathData="M18,26L18,18L26,18 M82,18L90,18L90,26 M90,82L90,90L82,90 M26,90L18,90L18,82" />
+</vector>
