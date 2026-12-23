@@ -2,7 +2,7 @@
 
 Correlate image timestamps and location metadata with an investigation window and document the resulting evidence trail.
 
-[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/digital-alibi-exif-forensics-android/releases/tag/debug-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
+[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/android-digital-alibi-app/releases/tag/debug-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
 
 ## End-to-End Architecture
 
@@ -59,8 +59,8 @@ Use **JDK 21**, Android Studio, and an Android SDK with the target platform inst
 | `app` | `com.digitalalibi.chronologer` | 26 | 34 | [Kotlin](app/src/main/java) |
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/digital-alibi-exif-forensics-android.git
-cd digital-alibi-exif-forensics-android
+git clone https://github.com/YeshwanthRajSelvaraj/android-digital-alibi-app.git
+cd android-digital-alibi-app
 ./gradlew assembleDebug testDebugUnitTest
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
